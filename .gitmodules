@@ -1,0 +1,9 @@
+[submodule "RPi4_Robot_Code"]
+	path = RPi4_Robot_Code
+	url = https://github.com/CarlosCaAl-UPV/RPi4_Robot_Code.git
+[submodule "RPi4_Robot_Server"]
+	path = RPi4_Robot_Server
+	url = https://github.com/CarlosCaAl-UPV/RPi4_Robot_Server.git
+[submodule "RPi4_Robot_3DModels"]
+	path = RPi4_Robot_3DModels
+	url = https://github.com/CarlosCaAl-UPV/RPi4_Robot_3DModels.git
